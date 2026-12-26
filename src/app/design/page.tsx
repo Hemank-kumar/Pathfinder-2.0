@@ -69,7 +69,7 @@ export default function DesignSystemPage() {
   };
 
   return (
-    <div className="min-h-screen bg-bg text-fg p-6 sm:p-10 max-w-5xl mx-auto space-y-10">
+    <div className="min-h-0 flex-1 overflow-y-auto bg-bg text-fg p-6 sm:p-10 max-w-5xl mx-auto space-y-10">
       {/* Top Header */}
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-line pb-6">
         <div>
